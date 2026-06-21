@@ -1,0 +1,1251 @@
+.imagem {
+
+    width: 400px;
+    display: block;
+    margin: auto; 
+}
+
+h1 {
+    color:#7a0010;
+    text-align: left;
+    width: 100%;
+    margin-bottom: 20px
+}
+
+h2 {
+    color: #7a0010;
+    text-align: left;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color:#a60000;
+    text-align: center;
+
+}
+
+body {
+    background-color: #0b0c0d;
+    font-family: 'curier new', courier, monospace;
+}
+
+
+.SG {
+    width:120px;  
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top:50px;
+}
+
+.estatisticas-sg {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+
+}
+.status-Damage-sg {
+    color: #a0a0a0
+}
+.status-Damage-sg span {
+    color: #00ff66
+}
+
+.status-Reload-Speed-sg {
+    color: #a0a0a0
+}
+.status-Reload-Speed-sg span {
+    color: #00ff66
+}
+
+.status-Capacity-sg {
+    color: #a0a0a0
+}
+.status-Capacity-sg span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-sg {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-sg span {
+    color:#00ff66
+}
+
+.status-Accuracy-sg {
+    color:#a0a0a0
+}
+.status-Accuracy-sg span {
+    color:#00ff66
+}
+
+
+.RED {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-red {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+
+}
+
+.status-Damage-red {
+    color: #a0a0a0
+}
+.status-Damage-red span {
+    color:#ffd700
+}
+
+.status-Reload-Speed-red {
+    color:#a0a0a0
+}
+.status-Reload-Speed-red span {
+    color:#00ff66
+}
+
+.status-Capacity-red {
+    color:#a0a0a0
+}
+.status-Capacity-red span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-red {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-red span {
+    color:#00ff66
+}
+
+.status-Accuracy-red {
+    color:#a0a0a0
+}
+.status-Accuracy-red span {
+    color:#00ff66
+}
+
+
+.NINE {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-nine {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-nine {
+    color: #a0a0a0
+}
+.status-Damage-nine span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-nine {
+    color:#a0a0a0
+}
+.status-Reload-Speed-nine span {
+    color:#00ff66
+}
+
+.status-Capacity-nine {
+    color:#a0a0a0
+}
+.status-Capacity-nine span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-nine {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-nine span {
+    color:#00ff66
+}
+
+.status-Accuracy-nine {
+    color:#a0a0a0
+}
+.status-Accuracy-nine span {
+    color:#00ff66
+}
+
+
+.Punisher {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-punisher {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-punisher {
+    color: #a0a0a0
+}
+.status-Damage-punisher span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-punisher {
+    color:#a0a0a0
+}
+.status-Reload-Speed-punisher span {
+    color:#00ff66
+}
+
+.status-Capacity-punisher {
+    color:#a0a0a0
+}
+.status-Capacity-punisher span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-punisher {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-punisher span {
+    color:#00ff66
+}
+
+.status-Accuracy-punisher {
+    color:#a0a0a0
+}
+.status-Accuracy-punisher span {
+    color:#00ff66
+}
+
+.status-piercing-punisher {
+    color:#a0a0a0
+}
+.status-piercing-punisher span {
+    color:#ffd700
+}
+
+.Blacktail {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-blacktail {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-blacktail {
+    color: #a0a0a0
+}
+.status-Damage-blacktail span {
+    color:#ffd700
+}
+
+.status-Reload-Speed-blacktail {
+    color:#a0a0a0
+}
+.status-Reload-Speed-blacktail span {
+    color:#00ff66
+}
+
+.status-Capacity-blacktail {
+    color:#a0a0a0
+}
+.status-Capacity-blacktail span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-blacktail {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-blacktail span {
+    color:#00ff66
+}
+
+.status-Accuracy-blacktail {
+    color:#a0a0a0
+}
+.status-Accuracy-blacktail span {
+    color:#00ff66
+}
+
+.matilda {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-matilda {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-matilda {
+    color: #a0a0a0
+}
+.status-Damage-matilda span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-matilda {
+    color:#a0a0a0
+}
+.status-Reload-Speed-matilda span {
+    color:#00ff66
+}
+
+.status-Capacity-matilda {
+    color:#a0a0a0
+}
+.status-Capacity-matilda span {
+    color:#ffd700
+}
+
+.status-Rate-of-Fire-matilda {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-matilda span {
+    color:#00ff66
+}
+
+.status-Accuracy-matilda {
+    color:#a0a0a0
+}
+.status-Accuracy-matilda span {
+    color:#00ff66
+}
+
+.grupo-pistola summary {
+    background-color: #8b0000;
+    width:300px
+
+}
+
+.LE-5 {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-Le5 {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-LE-5 {
+    color: #a0a0a0
+}
+.status-Damage-LE-5 span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-LE-5 {
+    color:#a0a0a0
+}
+.status-Reload-Speed-LE-5 span {
+    color:#00ff66
+}
+
+.status-Capacity-LE-5 {
+    color:#a0a0a0
+}
+.status-Capacity-LE-5 span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-LE-5 {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-LE-5 span {
+    color:#00ff66
+}
+
+.status-Accuracy-LE-5 {
+    color:#a0a0a0
+}
+.status-Accuracy-LE-5 span {
+    color:#00ff66
+}
+
+.TMP {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-tmp {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-Tmp{
+    color: #a0a0a0
+}
+.status-Damage-Tmp span {
+    color:#ffd700
+}
+
+.status-Reload-Speed-Tmp {
+    color:#a0a0a0
+}
+.status-Reload-Speed-Tmp span {
+    color:#00ff66
+}
+
+.status-Capacity-Tmp {
+    color:#a0a0a0
+}
+.status-Capacity-Tmp span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-Tmp {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-Tmp span {
+    color:#00ff66
+}
+
+.status-Accuracy-Tmp {
+    color:#a0a0a0
+}
+.status-Accuracy-Tmp span {
+    color:#00ff66
+}
+
+.grupo-submetraladora summary {
+    background-color: #8b0000;
+    width:300px;
+}
+
+.SR-M1903 {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-sr-m1903 {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-m1 {
+    color: #a0a0a0
+}
+.status-Damage-m1 span {
+    color:#ffd700
+}
+
+.status-weak-point-damage-m1 {
+    color:#a0a0a0
+}
+
+.status-weak-point-damage-m1 span {
+    color:#ffd700
+}
+
+.status-Reload-Speed-m1 {
+    color:#a0a0a0
+}
+.status-Reload-Speed-m1 span {
+    color:#00ff66
+}
+
+.status-Capacity-m1 {
+    color:#a0a0a0
+}
+.status-Capacity-m1 span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-m1 {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-m1 span {
+    color:#00ff66
+}
+
+.status-Accuracy-m1 {
+    color:#a0a0a0
+}
+.status-Accuracy-m1 span {
+    color:#00ff66
+}
+
+.status-piercing-m1 {
+    color:#a0a0a0
+}
+.status-piercing-m1 span {
+    color:#00ff66
+}
+
+.STINGRAY {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-stingray {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-gray {
+    color: #a0a0a0
+}
+.status-Damage-gray span {
+    color:#00ff66
+}
+
+.status-weak-point-damage-gray {
+    color:#a0a0a0
+}
+
+.status-weak-point-damage-gray span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-gray {
+    color:#a0a0a0
+}
+.status-Reload-Speed-gray span {
+    color:#00ff66
+}
+
+.status-Capacity-gray {
+    color:#a0a0a0
+}
+.status-Capacity-gray span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-gray {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-gray span {
+    color:#ffd700
+}
+
+.status-Accuracy-gray {
+    color:#a0a0a0
+}
+.status-Accuracy-gray span {
+    color:#00ff66
+}
+
+.status-piercing-gray {
+    color:#a0a0a0
+}
+.status-piercing-gray span {
+    color:#00ff66
+}
+
+.CQBR-AR {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-CQbr-ar {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-CQ {
+    color: #a0a0a0
+}
+.status-Damage-CQ span {
+    color:#ffd700
+}
+
+.status-weak-point-damage-CQ {
+    color:#a0a0a0
+}
+
+.status-weak-point-damage-CQ span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-CQ {
+    color:#a0a0a0
+}
+.status-Reload-Speed-CQ span {
+    color:#00ff66
+}
+
+.status-Capacity-CQ {
+    color:#a0a0a0
+}
+.status-Capacity-CQ span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-CQ {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-CQ span {
+    color:#00ff66
+}
+
+.status-Accuracy-CQ {
+    color:#a0a0a0
+}
+.status-Accuracy-CQ span {
+    color:#00ff66
+}
+
+.status-piercing-CQ {
+    color:#a0a0a0
+}
+.status-piercing-CQ span {
+    color:#00ff66
+}
+
+.grupo-rifles summary {
+    background-color: #8b0000;
+    width:300px;
+}
+
+.w-780 {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-W-780 {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-780 {
+    color: #a0a0a0
+}
+.status-Damage-780 span {
+    color:#ffd700
+}
+
+.status-pellets-780 {
+    color:#a0a0a0
+}
+
+.status-pellets-780 span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-780 {
+    color:#a0a0a0
+}
+.status-Reload-Speed-780 span {
+    color:#00ff66
+}
+
+.status-Capacity-780 {
+    color:#a0a0a0
+}
+.status-Capacity-780 span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-780 {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-780 span {
+    color:#00ff66
+}
+
+.status-Accuracy-780 {
+    color:#a0a0a0
+}
+.status-Accuracy-780 span {
+    color:#00ff66
+}
+
+.Riot-Gun {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-riot-gun {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-gun {
+    color: #a0a0a0
+}
+.status-Damage-gun span {
+    color:#ffd700
+}
+
+.status-pellets-gun {
+    color:#a0a0a0
+}
+
+.status-pellets-gun span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-gun {
+    color:#a0a0a0
+}
+.status-Reload-Speed-gun span {
+    color:#00ff66
+}
+
+.status-Capacity-gun {
+    color:#a0a0a0
+}
+.status-Capacity-gun span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-gun {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-gun span {
+    color:#00ff66
+}
+
+.status-Accuracy-gun {
+    color:#a0a0a0
+}
+.status-Accuracy-gun span {
+    color:#00ff66
+}
+
+.SKULL-Shaker {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-skull {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-skull {
+    color: #a0a0a0
+}
+.status-Damage-skull span {
+    color:#ffd700
+}
+
+.status-pellets-skull {
+    color:#a0a0a0
+}
+
+.status-pellets-skull span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-skull {
+    color:#a0a0a0
+}
+.status-Reload-Speed-skull span {
+    color:#00ff66
+}
+
+.status-Capacity-skull {
+    color:#a0a0a0
+}
+.status-Capacity-skull span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-skull {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-skull span {
+    color:#00ff66
+}
+
+.status-Accuracy-skull {
+    color:#a0a0a0
+}
+.status-Accuracy-skull span {
+    color:#00ff66
+}
+
+.striKe {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-Strike {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-triker {
+    color: #a0a0a0
+}
+.status-Damage-triker span {
+    color:#00ff66
+}
+
+.status-pellets-triker {
+    color:#a0a0a0
+}
+
+.status-pellets-triker span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-triker {
+    color:#a0a0a0
+}
+.status-Reload-Speed-triker span {
+    color:#00ff66
+}
+
+.status-Capacity-triker {
+    color:#a0a0a0
+}
+.status-Capacity-triker span {
+    color:#ffd700
+}
+
+.status-Rate-of-Fire-triker {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-triker span {
+    color:#00ff66
+}
+
+.status-Accuracy-triker {
+    color:#a0a0a0
+}
+.status-Accuracy-triker span {
+    color:#00ff66
+}
+
+.grupo-escopetas summary {
+    background-color: #8b0000;
+    width:300px;
+}
+
+.Broken-Butterfly {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-butterfly {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-fly {
+    color:#a0a0a0
+}
+.status-Damage-fly span {
+    color:#ffd700
+}
+
+.status-pellets-fly {
+    color:#a0a0a0
+}
+
+.status-pellets-fly span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-fly {
+    color:#a0a0a0
+}
+.status-Reload-Speed-fly span {
+    color:#00ff66
+}
+
+.status-Capacity-fly {
+    color:#a0a0a0
+}
+.status-Capacity-fly span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-fly {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-fly span {
+    color:#00ff66
+}
+
+.status-Accuracy-fly {
+    color:#a0a0a0
+}
+.status-Accuracy-fly span {
+    color:#00ff66
+}
+
+.status-piercing-fly {
+    color:#a0a0a0
+}
+.status-piercing-fly span {
+    color:#00ff66
+}
+
+.KILLER7 {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-killer7 {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-k7 {
+    color: #a0a0a0
+}
+.status-Damage-k7 span {
+    color:#00ff66
+}
+
+.status-pellets-k7 {
+    color:#a0a0a0
+}
+
+.status-pellets-k7 span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-k7 {
+    color:#a0a0a0
+}
+.status-Reload-Speed-k7 span {
+    color:#00ff66
+}
+
+.status-Capacity-k7 {
+    color:#a0a0a0
+}
+.status-Capacity-k7 span {
+    color:#00ff66
+}
+
+.status-Rate-of-Fire-k7 {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-k7 span {
+    color:#00ff66
+}
+
+.status-Accuracy-k7 {
+    color:#a0a0a0
+}
+.status-Accuracy-k7 span {
+    color:#00ff66
+}
+
+.status-piercing-k7 {
+    color:#a0a0a0
+}
+.status-piercing-k7 span {
+    color:#00ff66
+}
+
+.grupo-magnum summary {
+    background-color: #8b0000;
+    width:300px;
+}
+
+.CHICAGO {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-Chicago {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-chic {
+    color: #a0a0a0
+}
+.status-Damage-chic span {
+    color:#00ff66
+}
+
+.status-pellets-chic {
+    color:#a0a0a0
+}
+
+.status-pellets-chic span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-chic {
+    color:#a0a0a0
+}
+.status-Reload-Speed-chic span {
+    color:#00ff66
+}
+
+.status-Capacity-chic {
+    color:#a0a0a0
+}
+.status-Capacity-chic span {
+    color:#ffd700
+}
+
+.status-Rate-of-Fire-chic {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-chic span {
+    color:#00ff66
+}
+
+.status-Accuracy-chic {
+    color:#a0a0a0
+}
+.status-Accuracy-chic span {
+    color:#00ff66
+}
+
+.status-condiçao-para-obter-condi {
+    color:#ffd700
+}
+
+.HANDCANNON {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+.estatisticas-Handcannon {
+    background-color: #141617;
+    width:100px;
+    padding: 50px;
+    border-radius: 15px;
+    margin: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+.status-Damage-HC {
+    color: #a0a0a0
+}
+.status-Damage-HC span {
+    color:#00ff66
+}
+
+.status-pellets-HC {
+    color:#a0a0a0
+}
+
+.status-pellets-HC span {
+    color:#00ff66
+}
+
+.status-Reload-Speed-HC {
+    color:#a0a0a0
+}
+.status-Reload-Speed-HC span {
+    color:#00ff66
+}
+
+.status-Capacity-HC {
+    color:#a0a0a0
+}
+.status-Capacity-HC span {
+    color:#ffd700
+}
+
+.status-Rate-of-Fire-HC {
+    color:#a0a0a0
+}
+.status-Rate-of-Fire-HC span {
+    color:#00ff66
+}
+
+.status-Accuracy-HC {
+    color:#a0a0a0
+}
+.status-Accuracy-HC span {
+    color:#00ff66
+}
+
+.status-piercing-HC {
+    color:#a0a0a0
+}
+.status-piercing-HC span {
+    color:#00ff66
+}
+
+.status-condiçao-para-obter-condi {
+    color:#ffd700
+}
+
+.grupo-especial summary {
+    background-color: #8b0000;
+    width:300px;
+}
+
+@media (max-width: 720px){
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
